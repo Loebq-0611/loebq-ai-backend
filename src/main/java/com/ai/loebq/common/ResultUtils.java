@@ -1,6 +1,6 @@
 package com.ai.loebq.common;
 
-import com.ai.loebq.exception.ErrorCode;
+import com.ai.loebq.exception.enums.ErrorCode;
 
 public class ResultUtils {
 

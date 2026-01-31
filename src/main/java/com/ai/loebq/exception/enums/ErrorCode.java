@@ -1,4 +1,4 @@
-package com.ai.loebq.exception;
+package com.ai.loebq.exception.enums;
 
 import lombok.Getter;
 

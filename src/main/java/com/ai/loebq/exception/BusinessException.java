@@ -1,5 +1,6 @@
 package com.ai.loebq.exception;
 
+import com.ai.loebq.exception.enums.ErrorCode;
 import lombok.Getter;
 
 @Getter
